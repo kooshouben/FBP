@@ -16,7 +16,7 @@ The camera pipeline is intended for macroscopic group movement analysis, not fac
 | File | Purpose |
 | --- | --- |
 | `FBP_TD1_A.toe` | TouchDesigner project for the audio-reactive condition. |
-| `FBP_TD1_A_VR_Interactive.toe` | TouchDesigner audio-reactive project with interactive/VR support. |
+| `FBP_TD1_A_VR_Interactive.toe` | TouchDesigner VR interactive for demonstration. |
 | `FBP_TD1_B.toe` | TouchDesigner project for the audience-energy-reactive condition. |
 | `CrowdEnergy_weka4p_v3.pde` | Processing application for OSC communication, KNN predictions, and study logging. |
 
@@ -41,7 +41,7 @@ The planned study uses four groups of 3–5 participants, with two tests per con
 
 1. Install the DroidCam app on the phone and the DroidCam client on the computer.
 2. Mount the phone securely above the participant area, aimed down at the group.
-3. Connect the phone and computer using a connection method supported by your DroidCam setup.
+3. Connect the phone and computer to the same WiFi network or hotspot.
 4. Start the DroidCam stream and select it as the camera/video source in TouchDesigner.
 5. Frame the area so the full participant space and the intended analysis zones are visible.
 6. Keep the camera position, framing, and lighting consistent between Condition A and Condition B.
